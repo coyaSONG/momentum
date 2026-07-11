@@ -10,7 +10,7 @@ function onGeoComplete(position) {
       const weatherIcon = document.querySelector("#weatherIcon");
       const weather = document.querySelector("#weather span:first-child");
       const city = document.querySelector("#weather span:last-child");
-      weatherIcon.src = `http://openweathermap.org/img/wn/${data.weather[0].icon}@2x.png`;
+      weatherIcon.src = `https://openweathermap.org/img/wn/${data.weather[0].icon}@2x.png`;
       weather.innerText = `${data.weather[0].main}\n${Math.floor(
         data.main.temp
       )}°`;
